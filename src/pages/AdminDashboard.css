@@ -1,0 +1,156 @@
+
+.admin-container {
+  min-height: 100vh;
+  background: #eef2ff;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-card {
+  max-width: 1250px;
+  margin: auto;
+  background: white;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.admin-title {
+  text-align: center;
+  color: #1e3a8a;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+/* Top bar */
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.user-count {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.logout-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}
+
+/* Cards */
+.section-card {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+/* Table */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-table th {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+}
+
+.admin-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-table tr:hover {
+  background: #f3f4f6;
+}
+
+/* Buttons */
+.delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.approve-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.approve-btn:hover {
+  background: #15803d;
+}
+
+.reject-btn:hover {
+  background: #b91c1c;
+}
+
+/* Status badges */
+.status-approved {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.status-pending {
+  background: #fef9c3;
+  color: #ca8a04;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
